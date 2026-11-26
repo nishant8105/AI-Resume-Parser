@@ -1,0 +1,15 @@
+pandas
+numpy
+nltk
+spacy
+scikit-learn
+joblib
+seaborn
+torch
+gensim
+transformers
+safetensors
+pypdf
+python-docx
+streamlit
+matplotlib

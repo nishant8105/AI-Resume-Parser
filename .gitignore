@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Datasets
+data/processed/
+data/raw/
+
+# Saved models and checkpoints
+models/saved_models/
+*.safetensors
+*.pth
+*.pkl
+*.bin
+*.npy
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+
+# Saved models and checkpoints
+models/saved_models/
+*.safetensors
+*.pth
+*.pkl
+*.bin
+*.npy
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
