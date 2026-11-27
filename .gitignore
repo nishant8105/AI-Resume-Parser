@@ -20,20 +20,8 @@ models/saved_models/
 *.bin
 *.npy
 
-# IDE & OS files
-.vscode/
-.idea/
-.DS_Store
-Thumbs.db
-
-
-# Saved models and checkpoints
-models/saved_models/
-*.safetensors
-*.pth
-*.pkl
-*.bin
-*.npy
+# Exception: include skill package model artifacts (required for the skill to work)
+!ai-resume-parser-skill/models/*.pkl
 
 # IDE & OS files
 .vscode/
